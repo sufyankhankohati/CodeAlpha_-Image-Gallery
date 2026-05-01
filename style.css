@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin: 20px;
+}
+
+/* Filters */
+.filters button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  background: #00c6ff;
+  color: white;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.filters button:hover {
+  background: #0072ff;
+}
+
+/* Gallery Grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Image Card */
+.item {
+  overflow: hidden;
+  border-radius: 15px;
+  position: relative;
+}
+
+.item img {
+  width: 100%;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.item:hover img {
+  transform: scale(1.1);
+}
+
+/* Lightbox */
+#lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+#lightbox img {
+  width: 60%;
+  border-radius: 10px;
+}
+
+#lightbox span {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  font-size: 40px;
+  cursor: pointer;
+}
+.item::after {
+  content: "View Image";
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  padding: 10px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.item:hover::after {
+  opacity: 1;
+}

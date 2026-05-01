@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="filters">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('city')">City</button>
+</div>
+
+<div class="gallery">
+
+  <div class="item nature">
+    <img src="https://t3.ftcdn.net/jpg/01/32/56/68/240_F_132566888_ZeN7dsOh6SS1w2nUJCFOC6kwPWZUQFLp.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item city">
+    <img src="https://t3.ftcdn.net/jpg/03/93/44/62/240_F_393446236_ee5Lijhv7oXPy1P7eZ2UX5xU17FJ0zWU.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item nature">
+    <img src="https://as1.ftcdn.net/v2/jpg/02/87/90/92/1000_F_287909239_K8bMpb0M9oUyOI8zrdqpKPQnIlC73WfD.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item city">
+    <img src="https://t4.ftcdn.net/jpg/02/83/83/93/240_F_283839302_yt6JIsE96Pj4PydFDcBNKDUnuSpYB9h0.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item nature">
+    <img src="https://t3.ftcdn.net/jpg/00/49/54/56/240_F_49545683_bjOhdVIb84WtodAaXYLUTit3KjM0r0DJ.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item city">
+    <img src="https://t3.ftcdn.net/jpg/00/52/14/94/240_F_52149427_zpSBvXruuUbDlrWvrF3d4Z8Pp83OI788.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item nature">
+    <img src="https://t4.ftcdn.net/jpg/02/71/14/49/240_F_271144907_zqQe4UyhzZhaPocwgaAZJfCiBH3CK6P9.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item city">
+    <img src="https://t4.ftcdn.net/jpg/03/29/74/45/240_F_329744547_jfN8tUkA33BxvJWrRNVea7VHdOr429Hb.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <div class="item nature">
+    <img src="https://t3.ftcdn.net/jpg/02/11/62/62/240_F_211626208_VmwZdd8J5EHsopb9dDyhr7KvTvCYqdXB.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+
+
+  <div class="item city">
+    <img src="https://t4.ftcdn.net/jpg/00/60/59/53/240_F_60595305_IGYSSlS29HZmbLjH58wxozbaad07ex7n.jpg" onclick="openLightbox(this.src)">
+  </div>
+</div>
+
+<div id="lightbox">
+  <span onclick="closeLightbox()"></span>
+  <img id="lightbox-img">
+</div>
+
+<script src="back_script.js"></script>
+</body>
+</html>
